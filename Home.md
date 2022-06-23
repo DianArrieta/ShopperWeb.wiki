@@ -4,18 +4,22 @@ Welcome to the ShopperWeb wiki!
 
 ## Dependencias:
 
+Agrega a tu archivo `pom.xml` en la sección   `Test dependencies for all projects`
+
+
+```
 <dependency>
   <groupId>org.mock-server</groupId>
   <artifactId>mockserver-netty-no-dependencies</artifactId>
   <version>5.13.2</version>
 </dependency>
-
+```
 
 ## Configuración de inicialización y persistencia:
 
 ### inicializacion de expectativas:
 
-En el archivo initializerJson.json se establecen en una matriz las expectativas serializadas para que estén disponibles tan pronto como se inicie Mockserver, por ejemplo:
+En el archivo `initializerJson.json` se establecen en una matriz las expectativas serializadas para que estén disponibles tan pronto como se inicie Mockserver, por ejemplo:
 ```sh
 [
   {
@@ -52,10 +56,10 @@ Changes are detected at most after 5 seconds if the file contents has changed.
 en una tabla: 
 |Property                                                  |Description                                                        |   
 | :------                                                  | :------                                                           | 
-|mockserver.watchInitializationJson=true                   | el archivo json de inicialización se observará en busca de cambios|
-|mockserver.initializationJsonPath=initializerJson.json    | ruta al archivo json utilizado para inicializar las expectativas. |
-|mockserver.persistExpectations=true                       |Habilita la persistencia de las expectativas como json.            |
-|mockserver.persistedExpectationsPath=initializerJson.json | Ruta al archivo initializerJson.json.                             |   
+|`mockserver.watchInitializationJson=true`                   | el archivo json de inicialización se observará en busca de cambios|
+|`mockserver.initializationJsonPath=initializerJson.json`    | ruta al archivo json utilizado para inicializar las expectativas. |
+|`mockserver.persistExpectations=true`                       |Habilita la persistencia de las expectativas como json.            |
+|`mockserver.persistedExpectationsPath=initializerJson.json` | Ruta al archivo initializerJson.json.                             |   
 
 
 
