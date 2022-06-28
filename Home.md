@@ -1,4 +1,3 @@
-# Home
 > * Dependence
 > * Running Mockserver
 > * Configuration file 
